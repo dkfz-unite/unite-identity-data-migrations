@@ -8,8 +8,8 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.11" />
-		<PackageReference Include="Unite.Identity.Data" Version="4.3.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.34" />
+		<PackageReference Include="Unite.Identity.Data" Version="4.4.0" />
 	</ItemGroup>
 
 	<ItemGroup>
