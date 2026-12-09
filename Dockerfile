@@ -1,9 +1,9 @@
 # syntax=docker/dockerfile:1
 
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS base
 WORKDIR /app
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 ARG USER
 WORKDIR /src
 COPY ["Unite.Identity.Data.Migrations/Unite.Identity.Data.Migrations.csproj", "Unite.Identity.Data.Migrations/"]
